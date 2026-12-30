@@ -1,0 +1,61 @@
+WebSweep DMCA Takedown Policy
+Last modified December 30, 2026.
+
+Proctorio / WebSweep
+
+Overview
+
+Proctorio's WebSweep service scans external websites for institutional exam content (questions, answers, and related materials) that has been copied and posted without authorization. When WebSweep identifies a likely match, the institution reviews the match and may authorize Proctorio, acting as the institution's agent, to generate and send a takedown notice to the operator of the site hosting the infringing content, in accordance with the Digital Millennium Copyright Act, 17 U.S.C. § 512.
+
+This policy describes (1) how WebSweep's takedown-notice service works, (2) the statutory elements included in every notice WebSweep sends, and (3) separately, how to report a claim of infringement regarding content hosted on Proctorio's own platform (a distinct matter from WebSweep's third-party takedown service).
+
+1. How WebSweep Takedown Notices Work
+
+WebSweep presents each detected match individually for institution review before any notice is sent. Proctorio does not generate or send notices against newly detected matches automatically or without this review step. The institution's on-file signature authorizes Proctorio to generate and send notices on the institution's behalf using its certification, for matches the institution has reviewed and elected to act on. It is not a grant of authority to act on future, unreviewed matches.
+
+Because each notice is sent to the third-party hosting site (not to Proctorio), any counter-notification regarding that content is a matter between the subscriber and that hosting site, under that site's own DMCA process—not a process Proctorio administers. See Section 3 for the separate process that applies when a claim concerns content hosted by Proctorio itself.
+
+2. Statutory Elements Included in Every WebSweep Notice
+
+Every notice WebSweep generates on an institution's behalf includes the elements required for an effective notification under 17 U.S.C. § 512(c)(3)(A):
+
+• A physical or electronic signature of, and contact information for, the institution or person authorized to act on behalf of the copyright owner.
+
+• Identification of the copyrighted work claimed to have been infringed, and of the infringing material's location (the specific URL where the match was found).
+
+• A statement of good faith belief that the use of the material is not authorized by the copyright owner, its agent, or the law.
+
+• A statement, made under penalty of perjury, that the information in the notice is accurate and that the institution is authorized to act on behalf of the copyright owner.
+
+The certification an institution user agrees to when first using WebSweep's takedown feature incorporates these same statutory elements, consistent with the notices generated on its behalf.
+
+3. Reporting Infringement on Proctorio's Own Platform
+
+The process above concerns WebSweep notices sent to third-party sites. Separately, if you believe material hosted on a Proctorio-operated platform or service (as opposed to a third-party site identified by WebSweep) infringes your copyright, please submit a notice, including the same statutory elements listed in Section 2 above, to Proctorio's Designated Agent, registered with the U.S. Copyright Office's DMCA Designated Agent Directory (Registration No. DMCA-1017082):
+
+Copyright Department
+Proctor.io Incorporated
+7340 E Main St, Ste 203
+Scottsdale, AZ 85251
+Phone: (480) 428-4076
+Email: copyright@proctorio.com
+
+4. Counter-Notification (Proctorio-Hosted Content Only)
+
+This counter-notification process applies only to content removed or disabled on a Proctorio-operated platform in response to a notice submitted under Section 3. It does not apply to WebSweep notices sent to third-party sites (see Section 1).
+
+A subscriber whose material was removed or disabled, who believes this occurred as a result of mistake or misidentification, may submit a counter-notification to the Designated Agent above, including:
+
+• A physical or electronic signature of the subscriber.
+
+• Identification of the material removed or disabled, and its location before removal.
+
+• A statement under penalty of perjury that the subscriber has a good faith belief the material was removed or disabled as a result of mistake or misidentification.
+
+• The subscriber's name, address, and telephone number, and consent to the jurisdiction of the Federal District Court for the judicial district where that address is located, and to accept service of process from the original complaining party or their agent.
+
+Upon receipt of a valid counter-notification, Proctorio will provide a copy to the original complaining party and inform them that the removed material will be restored in 10 to 14 business days unless the Designated Agent receives notice that the complaining party has filed an action seeking a court order to restrain the subscriber from engaging in infringing activity.
+
+5. Repeat Infringer Policy
+
+In appropriate circumstances, Proctorio will terminate, in its discretion, access for users who are determined to be repeat infringers.
